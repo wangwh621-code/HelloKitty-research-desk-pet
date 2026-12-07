@@ -1,0 +1,297 @@
+{
+  "name": "Research Desk Pet",
+  "sourceOnly": true,
+  "canvas": [
+    320,
+    320
+  ],
+  "states": {
+    "idle": {
+      "frames": [
+        "frames/idle/000.png",
+        "frames/idle/001.png",
+        "frames/idle/002.png",
+        "frames/idle/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "hover": {
+      "frames": [
+        "frames/hover/000.png",
+        "frames/hover/001.png",
+        "frames/hover/002.png",
+        "frames/hover/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "dragging": {
+      "frames": [
+        "frames/dragging/000.png",
+        "frames/dragging/001.png",
+        "frames/dragging/002.png",
+        "frames/dragging/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "working": {
+      "frames": [
+        "frames/working/000.png",
+        "frames/working/001.png",
+        "frames/working/002.png",
+        "frames/working/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "bored": {
+      "frames": [
+        "frames/bored/000.png",
+        "frames/bored/001.png",
+        "frames/bored/002.png",
+        "frames/bored/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "permission": {
+      "frames": [
+        "frames/permission/000.png",
+        "frames/permission/001.png",
+        "frames/permission/002.png",
+        "frames/permission/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "completed": {
+      "frames": [
+        "frames/completed/000.png",
+        "frames/completed/001.png",
+        "frames/completed/002.png",
+        "frames/completed/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": false
+    },
+    "failed": {
+      "frames": [
+        "frames/failed/000.png",
+        "frames/failed/001.png",
+        "frames/failed/002.png",
+        "frames/failed/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": false
+    },
+    "closing": {
+      "frames": [
+        "frames/closing/000.png",
+        "frames/closing/001.png",
+        "frames/closing/002.png",
+        "frames/closing/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": false
+    }
+  },
+  "taskThemes": {
+    "slides": {
+      "frames": [
+        "frames/slides/000.png",
+        "frames/slides/001.png",
+        "frames/slides/002.png",
+        "frames/slides/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "literature": {
+      "frames": [
+        "frames/literature/000.png",
+        "frames/literature/001.png",
+        "frames/literature/002.png",
+        "frames/literature/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "writing": {
+      "frames": [
+        "frames/writing/000.png",
+        "frames/writing/001.png",
+        "frames/writing/002.png",
+        "frames/writing/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "data": {
+      "frames": [
+        "frames/data/000.png",
+        "frames/data/001.png",
+        "frames/data/002.png",
+        "frames/data/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "experiment": {
+      "frames": [
+        "frames/experiment/000.png",
+        "frames/experiment/001.png",
+        "frames/experiment/002.png",
+        "frames/experiment/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "code": {
+      "frames": [
+        "frames/code/000.png",
+        "frames/code/001.png",
+        "frames/code/002.png",
+        "frames/code/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "figures": {
+      "frames": [
+        "frames/figures/000.png",
+        "frames/figures/001.png",
+        "frames/figures/002.png",
+        "frames/figures/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "submission": {
+      "frames": [
+        "frames/submission/000.png",
+        "frames/submission/001.png",
+        "frames/submission/002.png",
+        "frames/submission/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "planning": {
+      "frames": [
+        "frames/planning/000.png",
+        "frames/planning/001.png",
+        "frames/planning/002.png",
+        "frames/planning/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    },
+    "break": {
+      "frames": [
+        "frames/break/000.png",
+        "frames/break/001.png",
+        "frames/break/002.png",
+        "frames/break/003.png"
+      ],
+      "durationsMs": [
+        340,
+        120,
+        200,
+        120
+      ],
+      "loop": true
+    }
+  }
+}
